@@ -1,39 +1,45 @@
+import {useState} from 'react'
+import Logo from './Icon'
+
 const Header = () => {
+  const [isOpen, setIsOpen] = useState(false)
+
   return (
-    <header className="border-2 px-6 py-9 flex justify-between items-center">
+    <header className="px-6 py-9 flex justify-between items-center">
       <div className="w-40 ">
         <img src="/images/logo-bookmark.svg" alt="Page Logo" />
       </div>
 
-      <button type="button" className="cursor-pointer">
+      <button type="button" className="cursor-pointer transition-transform duration-300 ease hover:scale-110" onClick={() => setIsOpen(!isOpen)}>
         <img src="/images/icon-hamburger.svg" alt="Hamburger Menu" />
       </button>
 
-      <nav className="px-6 fixed inset-0 bg-blue950 text-white">
-        <div className="py-9 flex justify-between items-center">
-          <div className="w-40 text-white">
-            <img src="/images/logo-bookmark.svg" alt="Page Logo" />
+      <nav className={`${isOpen ? 'flex' : 'hidden'} px-6 fixed inset-0 bg-blue950/90 text-white flex-col justify-between`}>
+        <div>
+          <div className="py-9 flex justify-between items-center">
+            <div className="w-40">
+              <Logo className='text-white' accent='fill-blue950' />
+            </div>
+
+            <button type="button" className='cursor-pointer transition-transform duration-300 ease hover:scale-120' onClick={() => setIsOpen(!isOpen)}>
+              <img src="/public/images/icon-close.svg" alt="Close-icon" />
+            </button>
           </div>
-          <button type="button" >
-            <img src="/public/images/icon-close.svg" alt="Close-icon" />
+          <ul className="text-center font-Rubik font-normal text-lg my-2 [&>li]:py-4 [&>li]:cursor-pointer [&>li]:transition-transform [&>li]:duration-300 [&>li]:ease [&>li]:hover:scale-110 [&>li]:hover:[text-shadow:0_0_1rem_white]" >
+            <hr />
+            <li>FEATURES</li>
+            <hr />
+            <li>PRICING</li>
+            <hr />
+            <li>CONTACT</li>
+                    <hr />
+          </ul>
+          <button type="button" className='w-full p-2 font-bold border-2 rounded-lg text-lg my-5 transition-transform duration-300 ease hover:bg-blue950 hover:scale-105'>
+            LOGIN
           </button>
         </div>
-        <hr />
 
-        <ul>
-          <li>FEATURES</li>
-          <hr />
-          <li>PRICING</li>
-          <hr />
-          <li>CONTACT</li>
-					<hr />
-        </ul>
-
-        <button type="button">
-          LOGIN
-        </button>
-
-				<div>
+				<div className='flex items-center justify-center gap-8 mb-10 transition-transform duration-300 ease [&>div]:hover:scale-110'>
 					<div>
 						<img src="/public/images/icon-facebook.svg" alt="Facebook" />
 					</div>
