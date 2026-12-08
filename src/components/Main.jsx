@@ -1,0 +1,80 @@
+// import {useState} from 'react'
+import Button from "./Button"
+
+const Main = () => {
+  return (
+    <main className="font-rubik">
+      <section className="mb-35">
+        <div className="relative">
+          <div className="relative z-10">
+            <img src="/public/images/illustration-hero.svg" alt="Hero Image" />
+          </div>
+          <div className="absolute bottom-0 right-0 z-1 w-80 h-48 rounded-l-full bg-blue600">
+          </div>
+        </div>
+
+				<div className="text-center py-4 px-6">
+					<h1 className="text-3xl font-bold text-blue950 my-4">
+						A Simple Bookmark Manager
+					</h1>
+					<p className="text-blue950 text-2 mb-6">
+						A clean and simple interface to organize your favourite websites. Open a new browser tab and see your sites load instantly. Try it for free.
+					</p>
+					<div className="flex items-center justify-center gap-4">
+						<Button bgColor={"bg-blue600"} text={"Get it on Chrome"}/>
+						<Button bgColor={"bg-white"} textColor="text-blue950" text={"Get it on Firefox"}/>
+					</div>
+				</div>
+      </section>
+
+			<section className="px-6 text-blue950 text-center">
+				<div>
+					<h2 className="text-xl font-bold ">
+						Features
+					</h2>
+
+					<p className="text-center text-blue700 text my-3">
+						Our aim is to make it quick and easy for you to access your favourite websites. Your bookmarks sync between your devices so you can access them on the go.
+					</p>
+				</div>
+
+				<ul className="my-10 [&>li]:py-4 [&>li]:cursor-pointer [&>li]:relative">
+					<hr />
+					<li className="relative font-medium">Simple Bookmarking
+						<div className="absolute bottom-0 left-[30%] border-2 rounded w-35 border-red400 mx-auto "></div>
+					</li>
+					<hr />
+					<li>Speedy Searching
+						<div className="absolute bottom-0 left-[30%] border-2 rounded w-35 border-red400 mx-auto hidden "></div>
+					</li>
+					<hr />
+					<li>Easy Sharing
+						<div className="absolute bottom-0 left-[30%] border-2 rounded w-35 border-red400 mx-auto hidden "></div>
+					</li>
+					<hr />
+				</ul>
+
+				<div className="my-18">
+					<div className="relative">
+						<div className="relative z-10">
+							<img src="/public/images/illustration-features-tab-1.svg" alt="Hero Image" />
+						</div>
+						<div className="absolute top-15 right-10 w-80 h-48 rounded-r-full bg-blue600">
+						</div>
+					</div>
+				</div>
+
+				<div>
+					<h3 className="font-medium text-2xl my-5">
+						Bookmark in one click
+					</h3>
+					<p className="text-blue700">
+						Organize your bookmarks however you like. Our simple drag-and-drop interface gives you complete control over how you manage your favourite sites.
+					</p>
+				</div>
+			</section>
+    </main>
+	)
+}
+
+export default Main
