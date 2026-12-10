@@ -1,5 +1,7 @@
 // import {useState} from 'react'
 import Button from "./Button"
+import Card from "./Card"
+import Faq from "./Faq"
 
 const Main = () => {
   return (
@@ -27,7 +29,7 @@ const Main = () => {
 				</div>
       </section>
 
-			<section className="px-6 text-blue950 text-center">
+			<section className="px-6 mb-35 text-blue950 text-center">
 				<div>
 					<h2 className="text-xl font-bold ">
 						Features
@@ -59,7 +61,7 @@ const Main = () => {
 						<div className="relative z-10">
 							<img src="/public/images/illustration-features-tab-1.svg" alt="Hero Image" />
 						</div>
-						<div className="absolute top-15 right-10 w-80 h-48 rounded-r-full bg-blue600">
+						<div className="absolute top-10 right-10 w-80 h-50 rounded-r-full bg-blue600">
 						</div>
 					</div>
 				</div>
@@ -71,6 +73,32 @@ const Main = () => {
 					<p className="text-blue700">
 						Organize your bookmarks however you like. Our simple drag-and-drop interface gives you complete control over how you manage your favourite sites.
 					</p>
+				</div>
+			</section>
+
+			<section className="text-center px-6">
+				<div>
+					<h3 className="text-2xl my-4 font-medium text-blue950">
+						Download the extension
+					</h3>
+					<p className="text-blue700 mb-20">
+						We’ve got more browsers in the pipeline. Please do let us know if you’ve got a favourite you’d like us to prioritize.
+					</p>
+
+					<Card />
+					<Card imgSrc="/public/images/logo-firefox.svg" title="Add to Firefox" version="55"/>
+					<Card imgSrc="/public/images/logo-opera.svg" title="Add to Opera" version="46"/>
+				</div>
+
+				<div className="px-2 mb-30">
+					<h4 className="font-medium text-2xl text-blue950">Frequently Asked Questions</h4>
+					<p className="text-blue700 my-6">
+						Here are some of our FAQs. If you have any other questions you’d like answered please feel free to email us.
+					</p>
+
+					<Faq />
+
+					<Button bgColor="bg-blue600" text="More Info"/>
 				</div>
 			</section>
     </main>

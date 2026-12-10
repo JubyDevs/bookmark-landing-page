@@ -1,8 +1,20 @@
-import {useState} from 'react'
+import {useState, useEffect} from 'react'
 import Logo from './Icon'
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false)
+
+  useEffect (() => {
+    if(isOpen){
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+    }
+
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [isOpen]);
 
   return (
     <header className="px-6 py-9 flex justify-between items-center">
@@ -14,11 +26,11 @@ const Header = () => {
         <img src="/images/icon-hamburger.svg" alt="Hamburger Menu" />
       </button>
 
-      <nav className={`${isOpen ? 'flex' : 'hidden'} px-6 fixed inset-0 bg-blue950/90 text-white flex-col justify-between`}>
+      <nav className={`${isOpen ? 'flex' : 'hidden'} px-6 fixed inset-0 bg-blue950/90 text-white flex-col justify-between z-1000`}>
         <div>
           <div className="py-9 flex justify-between items-center">
             <div className="w-40">
-              <Logo className='text-white' accent='fill-blue950' />
+              <Logo text='white' accent='hsl(229, 31%, 21%)' circle={'white'} />             
             </div>
 
             <button type="button" className='cursor-pointer transition-transform duration-300 ease hover:scale-120' onClick={() => setIsOpen(!isOpen)}>
@@ -32,7 +44,7 @@ const Header = () => {
             <li>PRICING</li>
             <hr />
             <li>CONTACT</li>
-                    <hr />
+            <hr />
           </ul>
           <button type="button" className='w-full p-2 font-bold border-2 rounded-lg text-lg my-5 transition-transform duration-300 ease hover:bg-blue950 hover:scale-105'>
             LOGIN
