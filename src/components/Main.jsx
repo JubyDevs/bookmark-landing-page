@@ -11,7 +11,7 @@ const Main = () => {
           <div className="relative z-10">
             <img src="/public/images/illustration-hero.svg" alt="Hero Image" />
           </div>
-          <div className="absolute bottom-0 right-0 z-1 w-80 h-48 rounded-l-full bg-blue600">
+          <div className="absolute bottom-0 right-0 z-1 w-[80%] h-[80%] rounded-l-full bg-blue600">
           </div>
         </div>
 
@@ -61,7 +61,7 @@ const Main = () => {
 						<div className="relative z-10">
 							<img src="/public/images/illustration-features-tab-1.svg" alt="Hero Image" />
 						</div>
-						<div className="absolute top-10 right-10 w-80 h-50 rounded-r-full bg-blue600">
+						<div className="absolute top-[17%] left-[-10%] z-1 w-[90%] h-full rounded-r-full bg-blue600">
 						</div>
 					</div>
 				</div>

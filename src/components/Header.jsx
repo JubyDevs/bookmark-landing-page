@@ -22,11 +22,18 @@ const Header = () => {
         <img src="/images/logo-bookmark.svg" alt="Page Logo" />
       </div>
 
-      <button type="button" className="cursor-pointer transition-transform duration-300 ease hover:scale-110" onClick={() => setIsOpen(!isOpen)}>
+      <button type="button" className={`cursor-pointer 
+                                        transition-transform duration-300 ease hover:scale-110 
+                                        ${isOpen ? 'hidden' : 'block'}`} onClick={() => setIsOpen(!isOpen)}>
         <img src="/images/icon-hamburger.svg" alt="Hamburger Menu" />
       </button>
 
-      <nav className={`${isOpen ? 'flex' : 'hidden'} px-6 fixed inset-0 bg-blue950/90 text-white flex-col justify-between z-1000`}>
+      <nav className={`px-6 
+                      fixed inset-0 z-1000
+                      bg-blue950/90 text-white 
+                      flex flex-col justify-between
+                      transition-opacity duration-500  
+                      ${isOpen ? 'opacity-100 visible' : 'opacity-0 invisible pointer-events-none'}`}>
         <div>
           <div className="py-9 flex justify-between items-center">
             <div className="w-40">
