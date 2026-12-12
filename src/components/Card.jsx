@@ -19,7 +19,10 @@ const Card = ({imgSrc="/public/images/logo-chrome.svg",
 				<img src="/public/images/bg-dots.svg" alt="" />
 			</div>
 			
-			<Button bgColor="bg-blue600" text="Add & Install Extension" className="my-5 mx-6" />
+			<div className="m-6">
+				<Button text="Add & Install Extension"
+								style="font-bold text-white bg-blue600 py-4" />
+			</div>
 			
     </div>
   )

@@ -160,7 +160,9 @@ const Footer = () => {
             </p>
           </div>  
 
-          <Button type='submit' bgColor='bg-red400' text='Contact Us' className={`w-full ${display === 'block' ? 'hidden' : 'block'}`}/>
+          <div>
+            <Button type='submit' text='Contact Us' style={`font-bold text-xl p-4 bg-red400 ${display === 'block' ? 'hidden' : 'block'}`}/>
+          </div>
         </form>
       </div>
 

@@ -1,5 +1,6 @@
 import {useState, useEffect} from 'react'
 import Logo from './Icon'
+import Button from './Button'
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false)
@@ -17,23 +18,38 @@ const Header = () => {
   }, [isOpen]);
 
   return (
-    <header className="px-6 py-9 flex justify-between items-center">
+    <header className="px-6 py-9 
+                      flex justify-between items-center
+                      sm:px-10">
       <div className="w-40 ">
         <img src="/images/logo-bookmark.svg" alt="Page Logo" />
       </div>
 
       <button type="button" className={`cursor-pointer 
                                         transition-transform duration-300 ease hover:scale-110 
-                                        ${isOpen ? 'hidden' : 'block'}`} onClick={() => setIsOpen(!isOpen)}>
+                                        ${isOpen ? 'hidden' : 'block'}
+                                        sm:hidden`} onClick={() => setIsOpen(!isOpen)}>
         <img src="/images/icon-hamburger.svg" alt="Hamburger Menu" />
       </button>
+
+      <nav className='hidden sm:flex gap-4 items-center'>
+        <ul className='flex gap-4 text-blue950 text-sm
+                      [&>li]:cursor-pointer [&>li]:transition-transform [&>li]:duration-300 [&>li]:ease [&>li]:hover:scale-110'>
+          <li>FEATURES</li>
+          <li>PRICES</li>
+          <li>CONTACT</li>
+        </ul>
+
+        <Button text='LOGIN' style='px-6 py-2 bg-red400 text-white'/>
+      </nav>
 
       <nav className={`px-6 
                       fixed inset-0 z-1000
                       bg-blue950/90 text-white 
                       flex flex-col justify-between
                       transition-opacity duration-500  
-                      ${isOpen ? 'opacity-100 visible' : 'opacity-0 invisible pointer-events-none'}`}>
+                      ${isOpen ? 'opacity-100 visible' : 'opacity-0 invisible pointer-events-none'}
+                      `}>
         <div>
           <div className="py-9 flex justify-between items-center">
             <div className="w-40">
@@ -53,9 +69,8 @@ const Header = () => {
             <li>CONTACT</li>
             <hr />
           </ul>
-          <button type="button" className='w-full p-2 font-bold border-2 rounded-lg text-lg my-5 transition-transform duration-300 ease hover:bg-blue950 hover:scale-105'>
-            LOGIN
-          </button>
+          
+          <Button text='LOGIN' style='font-bold p-2 text-lg my-5 transition-transform duration-300 ease hover:bg-blue950 hover:scale-105 border-2 rounded-lg shadow-none'/>
         </div>
 
 				<div className='flex items-center justify-center gap-8 mb-10 transition-transform duration-300 ease [&>div]:hover:scale-110'>
