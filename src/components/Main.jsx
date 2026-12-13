@@ -1,9 +1,46 @@
-// import {useState} from 'react'
+import {useState} from 'react'
 import Button from "./Button"
 import Card from "./Card"
 import Faq from "./Faq"
 
 const Main = () => {
+
+	let [imgSrc, setImgSrc] = useState('/public/images/illustration-features-tab-1.svg');
+
+	let [h3, setH3] = useState('Bookmark in one click');
+
+	let [text, setText] = useState('Organize your bookmarks however you like. Our simple drag-and-drop interface gives you complete control over how you manage your favourite sites.');
+
+	const tabs = [
+	{
+		id: 1,
+		tabName : 'Simple Bookmarking',
+		imgSrc : '/public/images/illustration-features-tab-1.svg',
+		h3 : 'Bookmark in one click',
+		text: 'Organize your bookmarks however you like. Our simple drag-and-drop interface gives you complete control over how you manage your favourite sites.'
+	},{
+		id: 2,
+		tabName: 'Speedy Searching',
+		imgSrc: '/public/images/illustration-features-tab-2.svg',
+		h3: 'Intelligent search',
+		text: 'Our powerful search feature will help you find saved sites in no time at all. No need to trawl through all of your bookmarks.'
+	},{
+		id: 3,
+		tabName: 'Share your bookmarks',
+		imgSrc: '/public/images/illustration-features-tab-3.svg',
+		h3: 'Share your bookmarks',
+		text: 'Easily share your bookmarks and collections with others. Create a shareable link that you can send at the click of a button.'
+		}]
+
+	const [activeTab, setActiveTab] = useState(tabs[0]);
+
+	function changeTab (tab) {
+		setActiveTab(tab)
+		setImgSrc(tab.imgSrc)
+		setH3(tab.h3)
+		setText(tab.text)
+	}
+
   return (
     <main className="font-rubik sm:text-xl">
       <section className="mb-35 lg:flex lg:flex-row-reverse lg:pl-20">
@@ -41,13 +78,14 @@ const Main = () => {
 					</p>
 				</div>
 
-				<ul className="my-10 [&>li]:py-4 [&>div]:cursor-pointer [&>li]:hover:text-red400 
-				lg:flex lg:items-center lg:justify-center lg:[&>li]:py-0 lg:mt-30">
+				<ul className="my-10">
 
-					<hr className="lg:hidden"/>					
+					{/* <hr className="lg:hidden"/>					
 					<div>
 						<div className="lg:text-2xl lg:py-6 lg:px-10">
-							<li className="font-medium transition-transform duration-300 ease scale-100 hover:scale-105">
+							<li className="font-medium transition-transform duration-300 ease scale-100 hover:scale-105"
+							key={tabs.id}
+							>
 								Simple Bookmarking
 							</li>
 						</div>
@@ -57,7 +95,9 @@ const Main = () => {
 
 					<div>
 						<div className="lg:text-2xl lg:py-6 lg:px-10">
-							<li className="transition-transform duration-300 ease scale-100 hover:scale-105">
+							<li className="transition-transform duration-300 ease scale-100 hover:scale-105"
+							key={tabs.id}
+							onClick={changeTab2}>
 								Speedy Searching
 							</li>
 						</div>
@@ -67,20 +107,42 @@ const Main = () => {
 
 					<div>
 						<div className="lg:text-2xl lg:py-6 lg:px-10">
-							<li className="transition-transform duration-300 ease scale-100 hover:scale-105">
+							<li className="transition-transform duration-300 ease scale-100 hover:scale-105"
+							>
 								Easy Sharing
 							</li>
 						</div>
 						<div className="hidden border-2 mt-2 rounded w-35 border-red400 bg-red400 mx-auto lg:w-full"></div>
+					</div> */}
+
+					<div className='[&>li]:py-4 [&>div]:cursor-pointer [&>li]:hover:text-red400 
+					lg:flex lg:items-center lg:justify-center lg:[&>li]:py-0 lg:mt-30'>
+						<hr className="lg:hidden"/>
+
+						{tabs.map((tab) => (
+							<div key={tab.id}>
+								<div className="lg:text-2xl lg:py-6 lg:px-10">
+									<li className={`${activeTab.id === tab.id ? 'font-medium' : ''} transition-transform duration-300 ease scale-100 hover:scale-105`}
+									onClick={() => changeTab(tab)}>
+										{tab.tabName}
+									</li>
+								</div>
+								{activeTab.id === tab.id && (
+									<div key={tab.id} className="animate-underline border-2 mt-2 rounded w-35 border-red400 bg-red400 mx-auto lg:w-full "></div>
+								)}
+								<hr className="lg:hidden"/>
+							</div>
+						))}
 					</div>
-					<hr />
+					<hr className='w-[70%] mx-auto'/>
 				</ul>
+				
 
 				<div className="flex w-full h-auto">
 					<div className="my-18 sm:mb-30 lg:w-[50%]">
 						<div className="relative lg:pl-20">
 							<div className="relative z-10">
-								<img src="/public/images/illustration-features-tab-1.svg" alt="Hero Image" />
+								<img src={imgSrc} alt="Hero Image" />
 							</div>
 							<div className="absolute top-[17%] left-[-10%] z-1 w-[90%] h-full rounded-r-full bg-blue600">
 							</div>
@@ -89,10 +151,10 @@ const Main = () => {
 
 					<div className="lg:text-left lg:w-[50%] lg:pt-35 lg:px-20">
 						<h3 className="font-medium text-2xl my-5 sm:text-3xl">
-							Bookmark in one click
+							{h3}
 						</h3>
 						<p className="text-blue700 lg:mb-10">
-							Organize your bookmarks however you like. Our simple drag-and-drop interface gives you complete control over how you manage your favourite sites.
+							{text}
 						</p>
 						<div className="w-35">
 							<Button text="More Info" style='font-bold text-white p-4 bg-blue600 text-xl'/>

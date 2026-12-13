@@ -44,47 +44,15 @@ Some library suggestions can be found below:
 
 > 💎 [Upgrade to Pro](https://www.frontendmentor.io/pro?ref=style-guide) for design file access to see all design details and get hands-on experience using a professional workflow with tools like Figma.
 
-  More Info
 
-  Intelligent search
 
-  Our powerful search feature will help you find saved sites in no time at all. 
-  No need to trawl through all of your bookmarks.
 
-  More Info
 
-  Share your bookmarks
-
-  Easily share your bookmarks and collections with others. Create a shareable 
-  link that you can send at the click of a button.
+  
 
   More Info
 
   Download the extension
-
-
-  Frequently Asked Questions
-  
-
-
-  <!-- Question 1 -->
-
-  <!-- Answer 1 -->
-
-
-  <!-- Question 2 -->
-
-  <!-- Answer 2 -->
-
-
-  <!-- Question 3 -->
-
-  <!-- Answer 3 -->
-
-
-  <!-- Question 4 -->
-
-  <!-- Answer 4 -->
 
 
   More Info

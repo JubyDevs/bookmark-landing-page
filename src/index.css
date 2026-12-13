@@ -49,3 +49,19 @@ hr {
 .text-shadow {
     text-shadow: 0 0 1rem white;
 }
+
+@keyframes underline-grow {
+    from {
+        transform: scaleX(0);
+        opacity: 0;
+    }
+    to {
+        transform: scaleX(1);
+        opacity: 1;
+    }
+}
+
+.animate-underline {
+    animation: underline-grow .6s ease-out forwards;
+    transform-origin: center;
+}
