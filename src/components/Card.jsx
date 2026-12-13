@@ -6,7 +6,7 @@ const Card = ({imgSrc="/public/images/logo-chrome.svg",
 							 style
 }) => {
   return (
-    <div className={`sm:max-w-96 sm:mx-auto lg:mx-0 rounded-lg mx-6 flex flex-col shadow-xl shadow-blue600/40 mb-15 ${style}`}>
+    <div className={`sm:max-w-96 sm:mx-auto lg:mx-0 rounded-lg mx-6 flex flex-col shadow-xl shadow-blue600/40 mb-15 transition-transform duration-300 ease-in hover:scale-105 ${style}`}>
       <div className="px-8 pb-6 pt-10 border-blue700">
 				<div className="w-20 mx-auto mb-6">
 					<img src={imgSrc} alt="Card Image" />
