@@ -131,7 +131,7 @@ const Footer = () => {
 
   return (
     <footer className=" text-white bg-blue600 text-center font-rubik">
-      <div className=' pt-20 pb-15 px-7 sm:px-30 lg:w-[50%] lg:mx-auto'>
+      <div className='pt-20 pb-15 px-7 sm:px-20 lg:w-[50%] lg:mx-auto'>
         <div>
           <h4 className='my-2 uppercase text-sm tracking-widest font-medium'>
             35,000+ already joined
@@ -142,14 +142,14 @@ const Footer = () => {
         </div>
 
         <form noValidate onSubmit={handleSumbit} className='lg:flex lg:gap-5'>
-          <div className={`relative mb-5 text-left p-0.5 lg:mb-0 lg:w-[70%] ${displayCon}`}>
+          <div className={`relative mb-5 text-left p-0.5 lg:mb-0 lg:w-full ${displayCon}`}>
           
             <input
               type="text"
               value={email}
               onChange={emailChange}
               placeholder="Enter your email address"
-              className=' bg-white text-blue700 p-3 rounded w-full'
+              className=' bg-white text-blue700 p-3 rounded w-full '
             />
 
             <div className={`${display} absolute top-3 right-3 w-6`} id='errorIcon'>
@@ -160,8 +160,8 @@ const Footer = () => {
             </p>
           </div>  
 
-          <div>
-            <Button type='submit' text='Contact Us' style={`font-bold text-xl p-4 bg-red400 ${display === 'block' ? 'hidden' : 'block'}`}/>
+          <div className='lg:w-[40%]'>
+            <Button type='submit' text='Contact Us' style={`font-bold p-4 bg-red400 ${display === 'block' ? 'hidden' : 'block'}`}/>
           </div>
         </form>
       </div>

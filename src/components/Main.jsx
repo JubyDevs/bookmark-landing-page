@@ -121,8 +121,8 @@ const Main = () => {
 
 						{tabs.map((tab) => (
 							<div key={tab.id}>
-								<div className="lg:text-2xl lg:py-6 lg:px-10">
-									<li className={`${activeTab.id === tab.id ? 'font-medium' : ''} transition-transform duration-300 ease scale-100 hover:scale-105`}
+								<div className="lg:text-2xl py-3 lg:py-6 lg:px-10">
+									<li className={`transition-transform duration-300 ease ${activeTab.id === tab.id ? 'font-medium hover:none' : 'hover:text-red400 hover:scale-105'}`}
 									onClick={() => changeTab(tab)}>
 										{tab.tabName}
 									</li>
@@ -134,11 +134,11 @@ const Main = () => {
 							</div>
 						))}
 					</div>
-					<hr className='w-[70%] mx-auto'/>
+					<hr className='w-[70%] mx-auto hidden lg:block'/>
 				</ul>
 				
 
-				<div className="flex w-full h-auto">
+				<div className="lg:flex w-full lg:h-auto">
 					<div className="my-18 sm:mb-30 lg:w-[50%]">
 						<div className="relative lg:pl-20">
 							<div className="relative z-10">
@@ -156,7 +156,7 @@ const Main = () => {
 						<p className="text-blue700 lg:mb-10">
 							{text}
 						</p>
-						<div className="w-35">
+						<div className="w-35 hidden lg:block">
 							<Button text="More Info" style='font-bold text-white p-4 bg-blue600 text-xl'/>
 						</div>
 					</div>
