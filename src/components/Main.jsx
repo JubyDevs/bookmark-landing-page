@@ -79,42 +79,6 @@ const Main = () => {
 				</div>
 
 				<ul className="my-10">
-
-					{/* <hr className="lg:hidden"/>					
-					<div>
-						<div className="lg:text-2xl lg:py-6 lg:px-10">
-							<li className="font-medium transition-transform duration-300 ease scale-100 hover:scale-105"
-							key={tabs.id}
-							>
-								Simple Bookmarking
-							</li>
-						</div>
-						<div className="border-2 mt-2 rounded w-35 border-red400 bg-red400 mx-auto lg:w-full"></div>
-					</div>
-					<hr className="lg:hidden"/>
-
-					<div>
-						<div className="lg:text-2xl lg:py-6 lg:px-10">
-							<li className="transition-transform duration-300 ease scale-100 hover:scale-105"
-							key={tabs.id}
-							onClick={changeTab2}>
-								Speedy Searching
-							</li>
-						</div>
-						<div className="hidden border-2 mt-2 rounded w-35 border-red400 bg-red400 mx-auto lg:w-full"></div>
-					</div>
-					<hr className="lg:hidden"/>
-
-					<div>
-						<div className="lg:text-2xl lg:py-6 lg:px-10">
-							<li className="transition-transform duration-300 ease scale-100 hover:scale-105"
-							>
-								Easy Sharing
-							</li>
-						</div>
-						<div className="hidden border-2 mt-2 rounded w-35 border-red400 bg-red400 mx-auto lg:w-full"></div>
-					</div> */}
-
 					<div className='[&>li]:py-4 [&>div]:cursor-pointer [&>li]:hover:text-red400 
 					lg:flex lg:items-center lg:justify-center lg:[&>li]:py-0 lg:mt-30'>
 						<hr className="lg:hidden"/>

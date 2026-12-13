@@ -1,67 +1,92 @@
 @import "tailwindcss";
 
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 @theme {
-	--font-rubik: 'Rubik', sans-serif;
+  --font-rubik: "Rubik", sans-serif;
 
-	/* Colors */
+  /* Colors */
 
-	/* ### Primary */
+  /* ### Primary */
 
-	--color-blue600: hsl(231, 69%, 60%);
-	--color-blue700: hsl(229, 31%, 28%);
-	--color-red400: hsl(0, 94%, 66%);
+  --color-blue600: hsl(231, 69%, 60%);
+  --color-blue700: hsl(229, 31%, 28%);
+  --color-red400: hsl(0, 94%, 66%);
 
-	/* ### Neutral */
+  /* ### Neutral */
 
-	--color-grey50: hsl(0, 0%, 97%);
-	--color-blue950: hsl(229, 31%, 21%);	
+  --color-grey50: hsl(0, 0%, 97%);
+  --color-blue950: hsl(229, 31%, 21%);
 }
 
 @font-face {
-    font-family: "Rubik";
-    src: url("./assets/fonts/Rubik/Rubik-VariableFont_wght.ttf") format("truetype");
-    font-weight: 400;
-    font-style: normal;
-    font-display: swap;
+  font-family: "Rubik";
+  src: url("./assets/fonts/Rubik/Rubik-VariableFont_wght.ttf")
+    format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
-    font-family: "Rubik";
-    src: url("./assets/fonts/Rubik/Rubik-VariableFont_wght.ttf") format("truetype");
-    font-weight: 500;
-    font-style: normal;
-    font-display: swap;
+  font-family: "Rubik";
+  src: url("./assets/fonts/Rubik/Rubik-VariableFont_wght.ttf")
+    format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
 }
 
 img {
-    width: 100%;
-    height: auto;
+  width: 100%;
+  height: auto;
 }
 
 hr {
-    opacity: .2;
+  opacity: 0.2;
 }
 
 .text-shadow {
-    text-shadow: 0 0 1rem white;
+  text-shadow: 0 0 1rem white;
 }
 
 @keyframes underline-grow {
-    from {
-        transform: scaleX(0);
-        opacity: 0;
-    }
-    to {
-        transform: scaleX(1);
-        opacity: 1;
-    }
+  from {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
 }
 
 .animate-underline {
-    animation: underline-grow .6s ease-out forwards;
-    transform-origin: center;
+  animation: underline-grow 0.6s ease-out forwards;
+  transform-origin: center;
+}
+
+button:focus-visible {
+    outline: .2rem solid red;
+    outline-offset: .3rem;
+    border-radius: .3rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+
+    *,
+    *:before,
+    *:after {
+        animation-duration: 0.01ms;
+        animation-iteration-count: 1;
+        transition-duration: 0.01ms;
+        scroll-behavior: auto;
+    }
+
+    .animate-underline {
+        animation: none;
+    }
 }
