@@ -5,7 +5,7 @@ const Button = ({ type="button",
   return (
     <button
     type={type}
-    className={`w-full rounded cursor-pointer transition-transform duration-300 ease hover:scale-105 shadow-md shadow-blue600/50 ${style}`}>
+    className={`w-full rounded cursor-pointer transition-transform duration-300 ease hover:scale-105 shadow-md shadow-blue600/50 lg:text-sm ${style}`}>
         {text}
     </button>
   )

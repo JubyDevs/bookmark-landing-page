@@ -131,7 +131,7 @@ const Footer = () => {
 
   return (
     <footer className=" text-white  text-center font-rubik">
-      <div className='bg-blue600 pt-20 pb-15 px-7'>
+      <div className='bg-blue600 pt-20 pb-15 px-7 sm:px-30'>
         <div>
           <h4 className='my-2 uppercase text-sm tracking-widest font-medium'>
             35,000+ already joined
@@ -167,7 +167,7 @@ const Footer = () => {
       </div>
 
       <div className='bg-blue950 py-8 px-25'>
-        <div>
+        <div className='sm:w-70 mx-auto'>
           <Logo text='white' circle={'hsl(231, 69%, 60%)'}/>
         </div>
 

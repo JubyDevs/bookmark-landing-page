@@ -25,20 +25,26 @@ const Faq = () => {
 
     return (
       <div className='mb-10'>
+        <hr className='hidden lg:block'/>
         {faqs.map((faq, index) => (
           <div key={index}>
-            <button onClick={() => setOpenIndex(openIndex === index ? null : index)}
-                    className='w-full flex items-center justify-between text-left text-sm font-medium text-blue950 py-5'>
+            <button onClick={() => setOpenIndex(openIndex === index ? null : index)} 
+            className='w-full flex items-center justify-between text-left text-sm font-medium text-blue950 py-5 sm:text-xl'>
+
               {faq.question}
-            <div className={`transition-transform duration-300 ease ${openIndex === index ? "rotate-180" : ""}`}>
+
+              <div className={`transition-transform duration-300 ease hover:cursor-pointer ${openIndex === index ? "rotate-180" : ""}`}>
                 <img src="/public/images/icon-arrow.svg" alt="" />
               </div>
+
             </button>
+
             {openIndex === index && (
               <p className='pb-5 text-blue700'>
                 {faq.answer}
               </p>
             )}
+
             <hr />
           </div>
         ))}

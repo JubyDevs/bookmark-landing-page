@@ -20,8 +20,9 @@ const Header = () => {
   return (
     <header className="px-6 py-9 
                       flex justify-between items-center
-                      sm:px-10">
-      <div className="w-40 ">
+                      sm:px-10
+                      lg:p-20">
+      <div className="w-40 lg:w-60">
         <img src="/images/logo-bookmark.svg" alt="Page Logo" />
       </div>
 
@@ -32,15 +33,16 @@ const Header = () => {
         <img src="/images/icon-hamburger.svg" alt="Hamburger Menu" />
       </button>
 
-      <nav className='hidden sm:flex gap-4 items-center'>
+      <nav className='hidden sm:flex gap-4 items-center lg:gap-15'>
         <ul className='flex gap-4 text-blue950 text-sm
-                      [&>li]:cursor-pointer [&>li]:transition-transform [&>li]:duration-300 [&>li]:ease [&>li]:hover:scale-110'>
+                      [&>li]:cursor-pointer [&>li]:transition-transform [&>li]:duration-300 [&>li]:ease [&>li]:hover:scale-110
+                      lg:gap-10 lg:text-lg lg:[&>li]:hover:font-bold'>
           <li>FEATURES</li>
           <li>PRICES</li>
           <li>CONTACT</li>
         </ul>
 
-        <Button text='LOGIN' style='px-6 py-2 bg-red400 text-white'/>
+        <Button text='LOGIN' style='px-6 py-2 bg-red400 text-white lg:text-lg'/>
       </nav>
 
       <nav className={`px-6 
@@ -69,7 +71,7 @@ const Header = () => {
             <li>CONTACT</li>
             <hr />
           </ul>
-          
+
           <Button text='LOGIN' style='font-bold p-2 text-lg my-5 transition-transform duration-300 ease hover:bg-blue950 hover:scale-105 border-2 rounded-lg shadow-none'/>
         </div>
 
