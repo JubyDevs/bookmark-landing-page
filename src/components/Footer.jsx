@@ -130,19 +130,19 @@ const Footer = () => {
   }
 
   return (
-    <footer className=" text-white  text-center font-rubik">
-      <div className='bg-blue600 pt-20 pb-15 px-7 sm:px-30'>
+    <footer className=" text-white bg-blue600 text-center font-rubik">
+      <div className=' pt-20 pb-15 px-7 sm:px-30 lg:w-[50%] lg:mx-auto'>
         <div>
           <h4 className='my-2 uppercase text-sm tracking-widest font-medium'>
             35,000+ already joined
           </h4>
-          <p className='mb-8 font-bold text-xl leading-[1.2]'>
+          <p className='mb-8 font-bold text-xl leading-[1.2] lg:text-3xl'>
             Stay up-to-date with what we’re doing
           </p>
         </div>
 
-        <form noValidate onSubmit={handleSumbit}>
-          <div className={`relative mb-5 text-left p-0.5 ${displayCon}`}>
+        <form noValidate onSubmit={handleSumbit} className='lg:flex lg:gap-5'>
+          <div className={`relative mb-5 text-left p-0.5 lg:mb-0 lg:w-[70%] ${displayCon}`}>
           
             <input
               type="text"
@@ -150,7 +150,7 @@ const Footer = () => {
               onChange={emailChange}
               placeholder="Enter your email address"
               className=' bg-white text-blue700 p-3 rounded w-full'
-              />
+            />
 
             <div className={`${display} absolute top-3 right-3 w-6`} id='errorIcon'>
               <img src="/public/images/icon-error.svg" alt="" />
@@ -166,21 +166,24 @@ const Footer = () => {
         </form>
       </div>
 
-      <div className='bg-blue950 py-8 px-25'>
-        <div className='sm:w-70 mx-auto'>
-          <Logo text='white' circle={'hsl(231, 69%, 60%)'}/>
+      <div className='bg-blue950 py-8 px-25 lg:flex lg:justify-between lg:items-center'>
+        <div className='lg:flex lg:items-center lg:gap-20'>
+          <div className='sm:w-70 mx-auto lg:mx-0'>
+            <Logo text='white' circle={'hsl(231, 69%, 60%)'}/>
+          </div>
+          <ul className="text-center font-Rubik font-normal text-lg my-2 [&>li]:py-3 [&>li]:cursor-pointer [&>li]:transition-transform [&>li]:duration-300 [&>li]:ease [&>li]:hover:scale-110 [&>li]:hover:[text-shadow:0_0_1rem_white]
+          lg:flex lg:gap-10" >
+            <li>FEATURES</li>
+            <li>PRICING</li>
+            <li>CONTACT</li>
+          </ul>
         </div>
-
-        <ul className="text-center font-Rubik font-normal text-lg my-2 [&>li]:py-3 [&>li]:cursor-pointer [&>li]:transition-transform [&>li]:duration-300 [&>li]:ease [&>li]:hover:scale-110 [&>li]:hover:[text-shadow:0_0_1rem_white]" >
-          <li>FEATURES</li>
-          <li>PRICING</li>
-          <li>CONTACT</li>
-        </ul>
 
         <div className='flex items-center justify-center gap-8 transition-transform duration-300 ease [&>div]:hover:scale-110'>
 					<div>
 						<img src="/public/images/icon-facebook.svg" alt="Facebook" />
 					</div>
+
 					<div>
 						<img src="/public/images/icon-twitter.svg" alt="X" />
 					</div>
