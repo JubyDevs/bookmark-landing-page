@@ -32,8 +32,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [https://www.frontendmentor.io/solutions/bookmark-landing-page-using-react-dEVNwdZf0w](https://www.frontendmentor.io/solutions/bookmark-landing-page-using-react-dEVNwdZf0w)
+- Live Site URL: [https://jubydevs.github.io/bookmark-landing-page/](https://jubydevs.github.io/bookmark-landing-page/)
 
 ## My process
 
