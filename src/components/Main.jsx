@@ -46,7 +46,7 @@ const Main = () => {
       <section className="mb-35 lg:flex lg:flex-row-reverse lg:pl-20">
         <div className="relative">
           <div className="relative z-10">
-            <img src="/public/images/illustration-hero.svg" alt="Hero Image" />
+            <img src="./public/images/illustration-hero.svg" alt="Hero Image" />
           </div>
           <div className="absolute bottom-0 right-0 z-1 w-[80%] h-[80%] rounded-l-full bg-blue600">
           </div>
