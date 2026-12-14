@@ -1,6 +1,7 @@
 import Button from "./Button"
+import imageUrl from "../imageUrl"
 
-const Card = ({imgSrc="/public/images/logo-chrome.svg",
+const Card = ({imgSrc=imageUrl('logo-chrome.svg'),
 							 title="Add to Chrome",
 							 version="64",
 							 style
@@ -17,7 +18,7 @@ const Card = ({imgSrc="/public/images/logo-chrome.svg",
 			</div>
 			
 			<div>
-				<img src="/public/images/bg-dots.svg" alt="" />
+				<img src={imageUrl('bg-dots.svg')} alt="" />
 			</div>
 			
 			<div className="m-6">

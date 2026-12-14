@@ -1,6 +1,7 @@
 import {useState, useEffect} from 'react'
 import Logo from './Icon'
 import Button from './Button'
+import imageUrl from '../imageUrl'
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false)
@@ -23,14 +24,14 @@ const Header = () => {
                       sm:px-10
                       lg:p-20">
       <div className="w-40 lg:w-60">
-        <img src="/images/logo-bookmark.svg" alt="Page Logo" />
+        <img src={imageUrl('logo-bookmark.svg')} alt="Page Logo" />
       </div>
 
       <button type="button" className={`cursor-pointer 
                                         transition-transform duration-300 ease hover:scale-110 
                                         ${isOpen ? 'hidden' : 'block'}
                                         sm:hidden`} onClick={() => setIsOpen(!isOpen)}>
-        <img src="/images/icon-hamburger.svg" alt="Hamburger Menu" />
+        <img src={imageUrl('icon-hamburger.svg')} alt="Hamburger Menu" />
       </button>
 
       <nav className='hidden sm:flex gap-4 items-center lg:gap-15'>
@@ -59,7 +60,7 @@ const Header = () => {
             </div>
 
             <button type="button" className='cursor-pointer transition-transform duration-300 ease hover:scale-120' onClick={() => setIsOpen(!isOpen)}>
-              <img src="/public/images/icon-close.svg" alt="Close-icon" />
+              <img src={imageUrl('icon-close.svg')} alt="Close-icon" />
             </button>
           </div>
           <ul className="text-center font-Rubik font-normal text-lg my-2 [&>li]:py-4 [&>li]:cursor-pointer [&>li]:transition-transform [&>li]:duration-300 [&>li]:ease [&>li]:hover:scale-110 [&>li]:hover:[text-shadow:0_0_1rem_white]" >
@@ -77,10 +78,10 @@ const Header = () => {
 
 				<div className='flex items-center justify-center gap-8 mb-10 transition-transform duration-300 ease [&>div]:hover:scale-110'>
 					<div>
-						<img src="/public/images/icon-facebook.svg" alt="Facebook" />
+						<img src={imageUrl('icon-facebook.svg')} alt="Facebook" />
 					</div>
 					<div>
-						<img src="/public/images/icon-twitter.svg" alt="X" />
+						<img src={imageUrl('icon-twitter.svg')} alt="X" />
 					</div>
 				</div>
       </nav>

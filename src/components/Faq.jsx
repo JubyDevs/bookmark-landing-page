@@ -1,4 +1,5 @@
 import {useState} from 'react'
+import imageUrl from '../imageUrl'
 
 const faqs = [
     {
@@ -34,7 +35,7 @@ const Faq = () => {
               {faq.question}
 
               <div className={`transition-transform duration-300 ease hover:cursor-pointer ${openIndex === index ? "rotate-180" : ""}`}>
-                <img src="/public/images/icon-arrow.svg" alt="" />
+                <img src={imageUrl('icon-arrow.svg')} alt="" />
               </div>
 
             </button>

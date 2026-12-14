@@ -2,10 +2,11 @@ import {useState} from 'react'
 import Button from "./Button"
 import Card from "./Card"
 import Faq from "./Faq"
+import imageUrl from "../imageUrl"
 
 const Main = () => {
 
-	let [imgSrc, setImgSrc] = useState('/public/images/illustration-features-tab-1.svg');
+	let [imgSrc, setImgSrc] = useState(imageUrl('illustration-features-tab-1.svg'));
 
 	let [h3, setH3] = useState('Bookmark in one click');
 
@@ -15,19 +16,19 @@ const Main = () => {
 	{
 		id: 1,
 		tabName : 'Simple Bookmarking',
-		imgSrc : '/public/images/illustration-features-tab-1.svg',
+		imgSrc : imageUrl('illustration-features-tab-1.svg'),
 		h3 : 'Bookmark in one click',
 		text: 'Organize your bookmarks however you like. Our simple drag-and-drop interface gives you complete control over how you manage your favourite sites.'
 	},{
 		id: 2,
 		tabName: 'Speedy Searching',
-		imgSrc: '/public/images/illustration-features-tab-2.svg',
+		imgSrc: imageUrl('illustration-features-tab-2.svg'),
 		h3: 'Intelligent search',
 		text: 'Our powerful search feature will help you find saved sites in no time at all. No need to trawl through all of your bookmarks.'
 	},{
 		id: 3,
 		tabName: 'Share your bookmarks',
-		imgSrc: '/public/images/illustration-features-tab-3.svg',
+		imgSrc: imageUrl('illustration-features-tab-3.svg'),
 		h3: 'Share your bookmarks',
 		text: 'Easily share your bookmarks and collections with others. Create a shareable link that you can send at the click of a button.'
 		}]
@@ -46,7 +47,7 @@ const Main = () => {
       <section className="mb-35 lg:flex lg:flex-row-reverse lg:pl-20">
         <div className="relative">
           <div className="relative z-10">
-            <img src="./public/images/illustration-hero.svg" alt="Hero Image" />
+            <img src={imageUrl('illustration-hero.svg')} alt="Hero Image" />
           </div>
           <div className="absolute bottom-0 right-0 z-1 w-[80%] h-[80%] rounded-l-full bg-blue600">
           </div>
@@ -139,9 +140,9 @@ const Main = () => {
 					<div className="lg:flex lg:gap-10 lg:justify-center mb-30">
 						<Card style={'lg:mb-50'}/>
 
-						<Card imgSrc="/public/images/logo-firefox.svg" title="Add to Firefox" version="55" style={'lg:mt-10 lg:mb-40'}/>
+						<Card imgSrc={imageUrl('logo-firefox.svg')} title="Add to Firefox" version="55" style={'lg:mt-10 lg:mb-40'}/>
 
-						<Card imgSrc="/public/images/logo-opera.svg" title="Add to Opera" version="46" style={'lg:mt-20 lg:mb-30'}/>
+						<Card imgSrc={imageUrl('logo-opera.svg')} title="Add to Opera" version="46" style={'lg:mt-20 lg:mb-30'}/>
 					</div>
 				</div>
 

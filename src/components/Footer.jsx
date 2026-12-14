@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import Button from './Button.jsx'
 import Logo from './Icon'
+import imageUrl from '../imageUrl'
 
 const Footer = () => {
   const [email, setEmail] = useState('');
@@ -153,7 +154,7 @@ const Footer = () => {
             />
 
             <div className={`${display} absolute top-3 right-3 w-6`} id='errorIcon'>
-              <img src="/public/images/icon-error.svg" alt="" />
+              <img src={imageUrl('icon-error.svg')} alt="" />
             </div>
             <p className={`${display} text-sm p-2 italic font-medium`} >
               {errMsg}
@@ -181,11 +182,11 @@ const Footer = () => {
 
         <div className='flex items-center justify-center gap-8 transition-transform duration-300 ease [&>div]:hover:scale-110'>
 					<div>
-						<img src="/public/images/icon-facebook.svg" alt="Facebook" />
+						<img src={imageUrl('icon-facebook.svg')} alt="Facebook" />
 					</div>
 
 					<div>
-						<img src="/public/images/icon-twitter.svg" alt="X" />
+						<img src={imageUrl('icon-twitter.svg')} alt="X" />
 					</div>
 				</div>
       </div>
